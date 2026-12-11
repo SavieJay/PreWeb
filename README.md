@@ -1,6 +1,6 @@
 # PreCut website
 
-The marketing and download site for [PreCut](https://github.com/SavieJay/PreCut), a video editor for Android.
+The marketing and download site for [PreCut](https://github.com/FutureLabss/PreCut), a video editor for Android.
 Astro (static) with Tailwind CSS, hosted on Netlify. The plan and task list are in [`docs/PLAN.md`](docs/PLAN.md).
 
 ## Run it

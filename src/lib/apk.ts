@@ -3,9 +3,9 @@
 // `config.ts` keeps the last known values as the fallback, for a build that can't reach GitHub.
 import { apk as known } from "../config";
 
-const RELEASE_API = "https://api.github.com/repos/SavieJay/PreCut/releases/latest";
+const RELEASE_API = "https://api.github.com/repos/FutureLabss/PreCut/releases/latest";
 /** GitHub redirects this to the newest release's APK, so links never go stale. */
-const LATEST_URL = "https://github.com/SavieJay/PreCut/releases/latest/download/PreCut.apk";
+const LATEST_URL = "https://github.com/FutureLabss/PreCut/releases/latest/download/PreCut.apk";
 
 interface ReleaseAsset {
   name: string;
