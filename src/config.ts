@@ -29,7 +29,7 @@ export const play = {
  * own releases (published by the app's build on every push) and falls back to these values.
  */
 export const apk = {
-  url: "https://github.com/SavieJay/PreCut/releases/latest/download/PreCut.apk",
+  url: "https://github.com/FutureLabss/PreCut/releases/latest/download/PreCut.apk",
   // Build 71 (PreCut d22894d), the first published by the app's own workflow. From the release:
   // its size and the SHA-256 digest GitHub computes for the asset.
   sizeBytes: 35_663_689,
